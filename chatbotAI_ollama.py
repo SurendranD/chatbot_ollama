@@ -1,6 +1,7 @@
 import streamlit as st
 import ollama
-#Ollama allows you to easily download and run these Meta models (and others, like Mistral or Gemma) securely on your own machine without sending your data to the cloud.
+#Ollama allows you to easily download and run these Meta models 
+#(and others, like Mistral or Gemma) securely on your own machine without sending your data to the cloud.
 
 st.set_page_config(page_title="Customer Support Chatbot")
 
